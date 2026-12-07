@@ -4,7 +4,7 @@ An iOS app for remembering the people you meet at events, built with SwiftUI and
 
 ## Demo
 
-
+https://github.com/user-attachments/assets/f0ad3be2-206c-491e-8036-bbb25b14c877
 
 ## How to Run
 
